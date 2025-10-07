@@ -1,0 +1,17 @@
+{
+    "name": "ivand/vjezba_php",
+    "autoload": {
+        "psr-4": {
+            "Ivand\\VjezbaPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Idjurovi1",
+            "email": "idjurovic.dev@gmail.com"
+        }
+    ],
+    "require": {
+        "fakerphp/faker": "^1.24"
+    }
+}
